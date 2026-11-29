@@ -53,7 +53,7 @@ const heart = '<svg class="heart" viewBox="0 0 64 64" aria-hidden="true"><path d
 function nextDay(dow){const d=new Date();d.setHours(0,0,0,0);let add=(dow-d.getDay()+7)%7;if(add===0)add=7;d.setDate(d.getDate()+add);return d}
 const fmt=d=>d.toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
 const DAYS=[2,4,5].map(nextDay).sort((a,b)=>a-b).map(d=>({label:d.toLocaleDateString('en-US',{weekday:'long'}),sub:d.toLocaleDateString('en-US',{month:'short',day:'numeric'}),full:fmt(d)}));
-const ACTS=[["Dinner","somewhere cozy"],["Drinks","cocktails or wine"],["Movie","popcorn required"],["Winter festival","lights, cocoa, skating"],["A sweet treat","ice cream or cake"],["Surprise me",""]];
+const ACTS=[["Dinner","somewhere cozy"],["Drinks","cocktails or wine"],["Movie","popcorn required"],["Winter festival","lights, wine, (no) skating"],["A sweet treat","ice cream or cake"],["Surprise me",""]];
 const TIMES=["6:30 PM","7:00 PM","7:30 PM","8:00 PM","8:30 PM","9:00 PM"];
 const TEASES=["Bold move. Try again.","Weird, the button ran away. Probably a sign.","Okay, last chance. Think about it."];
 
